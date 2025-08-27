@@ -1,5 +1,15 @@
 # Load shared lib without dynamic linking library
 
+There are 3 ways to use functions from dynamic library:
+
+1. Dynamically link against it
+2. Use dynamic library functions like `dlopen`, `dlsym`
+3. DIY
+
+This is the DIY option of invoking the function from the dynamic library
+
+![ELF format diagram](docs/elf.png)
+
 Inside
 
 ```
