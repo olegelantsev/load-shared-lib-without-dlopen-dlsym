@@ -10,7 +10,7 @@ This is the DIY option of invoking the function from the dynamic library
 
 ![ELF format diagram](docs/elf.png)
 
-Inside
+Inside you will find:
 
 ```
 ├── Dockerfile       // somewhere to run this experiment
@@ -18,4 +18,11 @@ Inside
 ├── Makefile         // make
 ├── README.md
 └── shared-linux.cpp // shared library, i.e. function "sum"
+```
+
+## How to run
+
+```
+make build
+./main
 ```
