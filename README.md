@@ -8,7 +8,9 @@ There are 3 ways to use functions from dynamic library:
 
 This is the DIY option of invoking the function from the dynamic library
 
-![ELF format diagram](docs/elf.png)
+
+![DYI Loader](docs/high-level.png)
+
 
 Inside you will find:
 
@@ -26,3 +28,7 @@ Inside you will find:
 make build
 ./main
 ```
+
+Here is brief sketch of lookup the symbol in ELF shared library.
+
+![ELF format diagram](docs/elf.png)
